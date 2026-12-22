@@ -2658,6 +2658,9 @@ tbody td strong { color: var(--ink-900); }
   font-size: 20px;
   box-shadow: var(--shadow-lg);
 }
+/* ReplyPilot's widget.js pins its bubble inline at right:20px — place it beside
+   the in-app assistant launcher so the two bubbles do not cover each other. */
+body > button[aria-label="Open chat"] { right: 84px !important; }
 .assistant-shell {
   position: fixed;
   right: 16px;
